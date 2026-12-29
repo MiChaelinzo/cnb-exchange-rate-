@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@angular/build": "^22.3.2",
-    "@angular/cli": "^21.2.34",
+    "@angular/cli": "^22.3.2",
     "@angular/common": "^21.2.20",
     "@angular/compiler-cli": "^21.0.0",
     "@angular/platform-browser-dynamic": "^21.0.6",
